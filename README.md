@@ -15,11 +15,9 @@ IT STUDENT • BUILDER • EXPLORER
 
 ────────────── PROJECTS ───────────────
 
-💻 C++ Practice
 🌐 Web Projects
 
 ────────────── CONNECT ─────────────────
 
 LinkedIn • Medium • Instagram
 
-C++ • Python • HTML • JavaScript • Git & GitHub
